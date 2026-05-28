@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=KonqPopupMenu/Plugin
+X-KDE-ServiceTypes=KonqPopupMenu/Plugin
+MimeType=application/x-ips-patch;application/x-bps-patch;application/x-ups-patch;
+Actions=PatchSMWROM
+
+[Desktop Action PatchSMWROM]
+Name=Patch SMW ROM
+Icon=applications-games
+Exec=bash -c 'PATH="$HOME/.local/bin:$PATH" smw-patcher.sh "$@"' -- %F

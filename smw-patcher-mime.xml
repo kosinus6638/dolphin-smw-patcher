@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-ips-patch">
+    <comment>IPS Patch</comment>
+    <glob pattern="*.ips"/>
+  </mime-type>
+  <mime-type type="application/x-bps-patch">
+    <comment>BPS Patch</comment>
+    <glob pattern="*.bps"/>
+  </mime-type>
+  <mime-type type="application/x-ups-patch">
+    <comment>UPS Patch</comment>
+    <glob pattern="*.ups"/>
+  </mime-type>
+</mime-info>

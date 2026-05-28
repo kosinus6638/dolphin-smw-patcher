@@ -1,0 +1,9 @@
+CLAUDE.md
+
+# Clean ROM — copyrighted, must not be distributed
+*.sfc
+*.smc
+
+# flips binary — download from https://github.com/Alcaro/Flips
+flips-linux/
+flips-linux.zip
